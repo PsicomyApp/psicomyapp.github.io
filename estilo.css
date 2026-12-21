@@ -96,7 +96,7 @@ h1 em{color:var(--musgo);font-weight:445}
 .equipe-intro{text-align:center;margin:0 auto 2.35rem;max-width:45rem}
 .coordenacao{display:grid;align-items:center;gap:1.45rem;grid-template-columns:auto minmax(0,1fr) 44%;max-width:69rem;margin:0 auto 2.5rem;background:var(--creme);border:1px solid #eadbc5;border-radius:1.25rem;padding:2rem clamp(1.6rem,2.75vw,3rem)}
 .coordenacao>p{border-left:1px solid #ded2c3;padding-left:clamp(1.65rem,2.4vw,2.75rem)}
-.coordenacao .avatar{background:var(--vinho);color:var(--creme);width:5.1rem;font-size:2.15rem}
+.coordenacao .avatar{background:var(--vinho);color:var(--creme);width:6rem;font-size:2.15rem}
 .coordenacao .cargo{color:var(--musgo);text-transform:uppercase;font-weight:700;letter-spacing:.08em;line-height:1.4;font-size:.85rem;margin-bottom:.7rem}
 .coordenacao .nome{font-size:clamp(1.75rem,2.2vw,2.1rem)}
 .coordenacao .crp{font-weight:550;margin-top:.45rem;color:var(--grafite)}
@@ -104,7 +104,11 @@ h1 em{color:var(--musgo);font-weight:445}
 .grupo-equipe{width:94%;max-width:64rem;margin-inline:auto}
 .grupo-equipe+.grupo-equipe{margin-top:2.35rem}
 .grupo-equipe .rotulo{font-family:DM,Arial,sans-serif;font-size:.95rem;margin-bottom:.8rem}
-.avatar{flex:none;font:italic 500 1.55rem/1 var(--serif);padding-top:.25rem;margin-bottom:0;width:3.4rem}
+.avatar{position:relative;overflow:hidden;flex:none;font:italic 500 1.55rem/1 var(--serif);padding-top:.25rem;margin-bottom:0;width:4.25rem;box-shadow:0 0 0 3px #fff,0 0 0 4px #e6dbd0}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.coordenacao .avatar img{transform:scale(1.22);transform-origin:47% 0}
+.avatar img[src="equipe/luiz-filipe.jpg"]{transform:scale(2.08);transform-origin:52% 16%}
+.avatar img[src="equipe/beatriz.jpg"]{transform:scale(2.32);transform-origin:50% 60%}
 .pessoas{border-top:1px solid var(--linha)}
 .pessoas summary{gap:1.3rem;min-height:5.85rem;padding:1.18rem 0;text-align:left}
 .pessoas summary>span:nth-child(2){flex:1;min-width:0;display:grid;align-items:center;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:1.6rem}
@@ -113,7 +117,7 @@ h1 em{color:var(--musgo);font-weight:445}
 .pessoas>:nth-child(3n) .avatar{background:#faf1df;color:#825f30}
 .pessoas .nome{display:block;font:470 clamp(1.37rem,1.75vw,1.68rem)/1.1 var(--serif);letter-spacing:-.025em;color:var(--vinho)}
 .pessoas .atuacao{display:block;font:460 1rem/1.4 DM,Arial,sans-serif;color:var(--corpo)}
-.pessoas details p{font-size:1rem;padding:0 1.6rem 1.4rem 4.7rem;max-width:54rem}
+.pessoas details p{font-size:1rem;padding:0 1.6rem 1.4rem 5.55rem;max-width:54rem}
 .pessoas summary:hover .nome{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
 .pessoas a,details a{color:var(--vinho);text-decoration:underline;text-underline-offset:4px}
 .feed{background:var(--creme)}
@@ -209,13 +213,13 @@ select{width:100%;padding:.85rem 2.25rem .85rem 1rem;background:#fffaf5;border:1
  .servicos p{font-size:1rem;line-height:1.5}
  .lado{gap:6%}
 
- .avatar{width:3.25rem;font-size:1.45rem}
+ .avatar{width:3.75rem;font-size:1.45rem}
  .coordenacao{grid-template-columns:auto 1fr;gap:1rem 1.25rem}
  .coordenacao>p{grid-column:1/-1;border:none;padding:0}
  .grupo-equipe{width:100%}
  .pessoas summary{gap:1rem}
  .pessoas summary>span:nth-child(2){gap:1rem}
- .pessoas details p{padding-left:4.25rem}
+ .pessoas details p{padding-left:4.75rem}
  .rede .texto{width:38%}
  .posts{width:58%}
  .rede h2{font-size:2.35rem}
@@ -274,7 +278,7 @@ select{width:100%;padding:.85rem 2.25rem .85rem 1rem;background:#fffaf5;border:1
  .equipe-intro{margin-bottom:1.7rem}
 
  .coordenacao{padding:1.45rem;gap:1rem;margin-bottom:2rem}
- .coordenacao .avatar{width:4rem;font-size:1.8rem}
+ .coordenacao .avatar{width:5rem;font-size:1.8rem}
  .coordenacao .cargo{font-size:.79rem;letter-spacing:.06em}
  .coordenacao .crp{font-size:.94rem}
  .grupo-equipe+.grupo-equipe{margin-top:1.85rem}
@@ -297,7 +301,7 @@ select{width:100%;padding:.85rem 2.25rem .85rem 1rem;background:#fffaf5;border:1
 }
 @media(max-width:32rem){
  .coordenacao{grid-template-columns:1fr;gap:.7rem;text-align:center;padding:1.4rem 1.05rem}
- .coordenacao .avatar{justify-self:center;width:4.1rem;font-size:1.8rem}
+ .coordenacao .avatar{justify-self:center;width:5.25rem;font-size:1.8rem}
  .coordenacao .nome{font-size:1.67rem}
  .coordenacao .cargo{margin-bottom:.55rem}
  .coordenacao>p{border-top:1px solid #ded2c3;padding-top:.85rem}
@@ -316,6 +320,7 @@ select{width:100%;padding:.85rem 2.25rem .85rem 1rem;background:#fffaf5;border:1
  .posts a{flex-basis:57%}
 }
 @media(max-width:24.4rem){
+ .pessoas .avatar{width:3.35rem}
  .barra{gap:.6rem}
  .topo-cta{padding:.5rem .7rem;font-size:.815rem}
  .acoes{gap:.5rem}
